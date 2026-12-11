@@ -78,7 +78,7 @@ For a request to sort by `stars`, a field the catalog does not expose, in projec
     "supported": { "sortBy": ["name", "forks"] },
     "contribution": {
       "status": "open",
-      "repository": "https://github.com/anyorg/innersource-projects-mcp-demo-server",
+      "repository": "https://github.com/SAP-samples/project-aware-mcp-server",
       "guidelines": "project://contribution-guidelines",
       "note": "Capabilities not listed above are missing features. This project accepts contributions that add them via the propose-contribution tool."
     }
